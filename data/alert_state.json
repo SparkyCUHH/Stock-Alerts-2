@@ -1,9 +1,14 @@
 {
   "alerted": {
-    "INTR": {
-      "name": "Inter & Co. Inc.",
-      "price": 4.66,
-      "time": "2026-11-27T21:05:49.218247+00:00"
+    "LAES": {
+      "name": "SEALSQ Corp",
+      "price": 1.84,
+      "time": "2026-11-30T14:41:49.854415+00:00"
+    },
+    "SEER": {
+      "name": "Seer, Inc.",
+      "price": 1.895,
+      "time": "2026-11-30T14:41:49.854415+00:00"
     }
   }
 }
