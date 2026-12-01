@@ -1,24 +1,44 @@
 {
   "alerted": {
-    "DAVA": {
-      "name": "Endava plc",
-      "price": 1.87,
-      "time": "2026-12-01T05:10:24.535980+00:00"
+    "AMPL": {
+      "name": "Amplitude, Inc.",
+      "price": 19.41,
+      "time": "2026-12-01T23:46:29.009572+00:00"
     },
-    "FDMT": {
-      "name": "4D Molecular Therapeutics, Inc.",
-      "price": 12.31,
-      "time": "2026-12-01T05:10:24.535980+00:00"
+    "ANVS": {
+      "name": "Annovis Bio, Inc.",
+      "price": 1.24,
+      "time": "2026-12-01T23:46:29.009572+00:00"
+    },
+    "GLAS": {
+      "name": "Glass House Brands Inc. Subordi",
+      "price": 2.36,
+      "time": "2026-12-01T23:46:29.009572+00:00"
+    },
+    "GTN": {
+      "name": "Gray Media, Inc.",
+      "price": 6.99,
+      "time": "2026-12-01T23:46:29.009572+00:00"
     },
     "LAES": {
       "name": "SEALSQ Corp",
       "price": 1.84,
       "time": "2026-11-30T14:41:49.854415+00:00"
     },
-    "SEER": {
-      "name": "Seer, Inc.",
-      "price": 1.895,
-      "time": "2026-11-30T14:41:49.854415+00:00"
+    "SANA": {
+      "name": "Sana Biotechnology, Inc.",
+      "price": 2.5,
+      "time": "2026-12-01T23:46:29.009572+00:00"
+    },
+    "SBGI": {
+      "name": "Sinclair, Inc.",
+      "price": 16.91,
+      "time": "2026-12-01T23:46:29.009572+00:00"
+    },
+    "VSTS": {
+      "name": "Vestis Corporation",
+      "price": 15.78,
+      "time": "2026-12-01T23:46:29.009572+00:00"
     }
   }
 }
