@@ -1,5 +1,15 @@
 {
   "alerted": {
+    "DAVA": {
+      "name": "Endava plc",
+      "price": 1.87,
+      "time": "2026-12-01T05:10:24.535980+00:00"
+    },
+    "FDMT": {
+      "name": "4D Molecular Therapeutics, Inc.",
+      "price": 12.31,
+      "time": "2026-12-01T05:10:24.535980+00:00"
+    },
     "LAES": {
       "name": "SEALSQ Corp",
       "price": 1.84,
