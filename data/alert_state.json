@@ -1,19 +1,34 @@
 {
   "alerted": {
+    "ADTN": {
+      "name": "ADTRAN Holdings, Inc.",
+      "price": 6.0699,
+      "time": "2026-12-03T19:55:20.508870+00:00"
+    },
+    "INFQ": {
+      "name": "Infleqtion, Inc.",
+      "price": 10.16,
+      "time": "2026-12-03T19:55:20.508870+00:00"
+    },
     "LAES": {
       "name": "SEALSQ Corp",
       "price": 1.84,
       "time": "2026-11-30T14:41:49.854415+00:00"
     },
-    "NWL": {
-      "name": "Newell Brands Inc.",
-      "price": 7.055,
-      "time": "2026-12-02T18:32:22.433956+00:00"
+    "LX": {
+      "name": "LexinFintech Holdings Ltd.",
+      "price": 0.6471,
+      "time": "2026-12-03T19:55:20.508870+00:00"
     },
-    "UXIN": {
-      "name": "Uxin Limited",
-      "price": 0.8268,
-      "time": "2026-12-02T18:32:22.433956+00:00"
+    "QBTS": {
+      "name": "D-Wave Quantum Inc.",
+      "price": 10.565,
+      "time": "2026-12-03T19:55:20.508870+00:00"
+    },
+    "RGTI": {
+      "name": "Rigetti Computing, Inc.",
+      "price": 11.9734,
+      "time": "2026-12-03T19:55:20.508870+00:00"
     }
   }
 }
