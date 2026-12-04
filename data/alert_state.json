@@ -5,6 +5,11 @@
       "price": 6.0699,
       "time": "2026-12-03T19:55:20.508870+00:00"
     },
+    "EROC": {
+      "name": "ERock, Inc.",
+      "price": 7.92,
+      "time": "2026-12-04T10:02:11.092259+00:00"
+    },
     "INFQ": {
       "name": "Infleqtion, Inc.",
       "price": 10.16,
@@ -20,6 +25,11 @@
       "price": 0.6471,
       "time": "2026-12-03T19:55:20.508870+00:00"
     },
+    "NABL": {
+      "name": "N-able, Inc.",
+      "price": 5.53,
+      "time": "2026-12-04T10:02:11.092259+00:00"
+    },
     "QBTS": {
       "name": "D-Wave Quantum Inc.",
       "price": 10.565,
@@ -29,6 +39,16 @@
       "name": "Rigetti Computing, Inc.",
       "price": 11.9734,
       "time": "2026-12-03T19:55:20.508870+00:00"
+    },
+    "RSI": {
+      "name": "Rush Street Interactive, Inc.",
+      "price": 12.91,
+      "time": "2026-12-04T10:02:11.092259+00:00"
+    },
+    "SGHC": {
+      "name": "Super Group (SGHC) Limited",
+      "price": 11.5,
+      "time": "2026-12-04T10:02:11.092259+00:00"
     }
   }
 }
