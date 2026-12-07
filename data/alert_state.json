@@ -1,24 +1,3 @@
 {
-  "alerted": {
-    "BV": {
-      "name": "BrightView Holdings, Inc.",
-      "price": 10.26,
-      "time": "2026-12-05T01:30:01.418970+00:00"
-    },
-    "BYND": {
-      "name": "Beyond Meat, Inc.",
-      "price": 8.04,
-      "time": "2026-12-04T18:57:14.847669+00:00"
-    },
-    "FPI": {
-      "name": "Farmland Partners Inc.",
-      "price": 10.28,
-      "time": "2026-12-05T01:30:01.418970+00:00"
-    },
-    "SPWH": {
-      "name": "Sportsman's Warehouse Holdings,",
-      "price": 1.65,
-      "time": "2026-12-05T01:30:01.418970+00:00"
-    }
-  }
+  "alerted": {}
 }
