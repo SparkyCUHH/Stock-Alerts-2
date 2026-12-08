@@ -1,14 +1,3 @@
 {
-  "alerted": {
-    "ANVS": {
-      "name": "Annovis Bio, Inc.",
-      "price": 1.85,
-      "time": "2026-12-08T03:47:08.736285+00:00"
-    },
-    "XTND": {
-      "name": "Xtend AI Robotics, Inc.",
-      "price": 2.45,
-      "time": "2026-12-08T03:47:08.736285+00:00"
-    }
-  }
+  "alerted": {}
 }
