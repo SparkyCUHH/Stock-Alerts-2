@@ -1,5 +1,10 @@
 {
   "alerted": {
+    "GSIT": {
+      "name": "GSI Technology, Inc.",
+      "price": 3.21,
+      "time": "2026-12-09T12:37:50.004046+00:00"
+    },
     "LANV": {
       "name": "Lanvin Group Holdings Limited",
       "price": 0.7995,
@@ -13,11 +18,6 @@
     "SENS": {
       "name": "Senseonics Holdings, Inc.",
       "price": 12.08,
-      "time": "2026-12-09T01:05:44.881053+00:00"
-    },
-    "SMDS": {
-      "name": "DS Smith plc",
-      "price": 9.25,
       "time": "2026-12-09T01:05:44.881053+00:00"
     },
     "USNA": {
