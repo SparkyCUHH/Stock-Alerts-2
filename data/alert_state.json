@@ -1,19 +1,19 @@
 {
   "alerted": {
-    "NU": {
-      "name": "Nu Holdings Ltd.",
-      "price": 13.03,
-      "time": "2026-12-10T03:35:17.471055+00:00"
+    "BIOA": {
+      "name": "BioAge Labs, Inc.",
+      "price": 6.92,
+      "time": "2026-12-10T18:50:31.311628+00:00"
     },
-    "NUS": {
-      "name": "Nu Skin Enterprises, Inc.",
-      "price": 5.16,
-      "time": "2026-12-10T03:35:17.471055+00:00"
+    "PL": {
+      "name": "Planet Labs PBC",
+      "price": 12.72,
+      "time": "2026-12-10T18:50:31.311628+00:00"
     },
-    "OPTU": {
-      "name": "Optimum Communications, Inc.",
-      "price": 0.7904,
-      "time": "2026-12-10T03:35:17.471055+00:00"
+    "ZH": {
+      "name": "Zhihu Inc.",
+      "price": 3.11,
+      "time": "2026-12-10T18:50:31.311628+00:00"
     }
   }
 }
