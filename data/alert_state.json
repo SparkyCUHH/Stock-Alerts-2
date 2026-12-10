@@ -1,34 +1,19 @@
 {
   "alerted": {
-    "GSIT": {
-      "name": "GSI Technology, Inc.",
-      "price": 3.21,
-      "time": "2026-12-09T12:37:50.004046+00:00"
+    "NU": {
+      "name": "Nu Holdings Ltd.",
+      "price": 13.03,
+      "time": "2026-12-10T03:35:17.471055+00:00"
     },
-    "LANV": {
-      "name": "Lanvin Group Holdings Limited",
-      "price": 0.7995,
-      "time": "2026-12-09T01:05:44.881053+00:00"
+    "NUS": {
+      "name": "Nu Skin Enterprises, Inc.",
+      "price": 5.16,
+      "time": "2026-12-10T03:35:17.471055+00:00"
     },
-    "LUNG": {
-      "name": "Pulmonx Corporation",
-      "price": 3.42,
-      "time": "2026-12-09T01:05:44.881053+00:00"
-    },
-    "SENS": {
-      "name": "Senseonics Holdings, Inc.",
-      "price": 12.08,
-      "time": "2026-12-09T01:05:44.881053+00:00"
-    },
-    "USNA": {
-      "name": "USANA Health Sciences, Inc.",
-      "price": 17.23,
-      "time": "2026-12-09T01:05:44.881053+00:00"
-    },
-    "YEXT": {
-      "name": "Yext, Inc.",
-      "price": 8.8,
-      "time": "2026-12-09T01:05:44.881053+00:00"
+    "OPTU": {
+      "name": "Optimum Communications, Inc.",
+      "price": 0.7904,
+      "time": "2026-12-10T03:35:17.471055+00:00"
     }
   }
 }
