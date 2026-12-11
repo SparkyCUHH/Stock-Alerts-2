@@ -1,14 +1,24 @@
 {
   "alerted": {
+    "ASYS": {
+      "name": "Amtech Systems, Inc.",
+      "price": 12.3,
+      "time": "2026-12-11T09:30:23.493210+00:00"
+    },
     "BIOA": {
       "name": "BioAge Labs, Inc.",
       "price": 6.92,
       "time": "2026-12-10T18:50:31.311628+00:00"
     },
-    "PL": {
-      "name": "Planet Labs PBC",
-      "price": 12.72,
-      "time": "2026-12-10T18:50:31.311628+00:00"
+    "GLUE": {
+      "name": "Monte Rosa Therapeutics, Inc.",
+      "price": 11.11,
+      "time": "2026-12-11T09:30:23.493210+00:00"
+    },
+    "LCID": {
+      "name": "Lucid Group, Inc.",
+      "price": 2.97,
+      "time": "2026-12-11T09:30:23.493210+00:00"
     },
     "ZH": {
       "name": "Zhihu Inc.",
