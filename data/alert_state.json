@@ -1,29 +1,114 @@
 {
   "alerted": {
-    "ASYS": {
-      "name": "Amtech Systems, Inc.",
-      "price": 12.3,
-      "time": "2026-12-11T09:30:23.493210+00:00"
+    "ADCT": {
+      "name": "ADC Therapeutics SA",
+      "price": 1.63,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "BGS": {
+      "name": "B&G Foods, Inc.",
+      "price": 4.24,
+      "time": "2026-12-12T02:47:43.700441+00:00"
     },
     "BIOA": {
       "name": "BioAge Labs, Inc.",
       "price": 6.92,
       "time": "2026-12-10T18:50:31.311628+00:00"
     },
-    "GLUE": {
-      "name": "Monte Rosa Therapeutics, Inc.",
-      "price": 11.11,
-      "time": "2026-12-11T09:30:23.493210+00:00"
+    "CABO": {
+      "name": "Cable One, Inc.",
+      "price": 3.95,
+      "time": "2026-12-12T02:47:43.700441+00:00"
     },
-    "LCID": {
-      "name": "Lucid Group, Inc.",
-      "price": 2.97,
-      "time": "2026-12-11T09:30:23.493210+00:00"
+    "CARS": {
+      "name": "Cars.com Inc.",
+      "price": 13.59,
+      "time": "2026-12-12T02:47:43.700441+00:00"
     },
-    "ZH": {
-      "name": "Zhihu Inc.",
-      "price": 3.11,
-      "time": "2026-12-10T18:50:31.311628+00:00"
+    "DH": {
+      "name": "Definitive Healthcare Corp.",
+      "price": 1.59,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "DHX": {
+      "name": "DHI Group, Inc.",
+      "price": 4.16,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "FNKO": {
+      "name": "Funko, Inc.",
+      "price": 6.57,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "IAM": {
+      "name": "Iambic Therapeutics, Inc.",
+      "price": 17.98,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "JBLU": {
+      "name": "JetBlue Airways Corporation",
+      "price": 3.67,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "KVHI": {
+      "name": "KVH Industries, Inc.",
+      "price": 7.65,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "LX": {
+      "name": "LexinFintech Holdings Ltd.",
+      "price": 0.7815,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "PEPG": {
+      "name": "PepGen Inc.",
+      "price": 4.75,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "PYXS": {
+      "name": "Pyxis Oncology, Inc.",
+      "price": 1.93,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "QFIN": {
+      "name": "Qfin Holdings, Inc.",
+      "price": 6.04,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "RERE": {
+      "name": "ATRenew Inc.",
+      "price": 4.06,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "SABR": {
+      "name": "Sabre Corporation",
+      "price": 1.85,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "SFIX": {
+      "name": "Stitch Fix, Inc.",
+      "price": 3.45,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "SWIM": {
+      "name": "Latham Group, Inc.",
+      "price": 9.37,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "ULCC": {
+      "name": "Frontier Group Holdings, Inc.",
+      "price": 9.17,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "VLRS": {
+      "name": "Controladora Vuela Compania de ",
+      "price": 8.58,
+      "time": "2026-12-12T02:47:43.700441+00:00"
+    },
+    "XPOF": {
+      "name": "Xponential Fitness, Inc.",
+      "price": 5.19,
+      "time": "2026-12-12T02:47:43.700441+00:00"
     }
   }
 }
