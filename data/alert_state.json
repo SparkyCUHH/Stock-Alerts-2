@@ -1,69 +1,29 @@
 {
   "alerted": {
-    "BGS": {
-      "name": "B&G Foods, Inc.",
-      "price": 4.24,
-      "time": "2026-12-12T02:47:43.700441+00:00"
+    "ACAD": {
+      "name": "ACADIA Pharmaceuticals Inc.",
+      "price": 19.0,
+      "time": "2026-12-15T07:41:29.299929+00:00"
     },
-    "CABO": {
-      "name": "Cable One, Inc.",
-      "price": 3.95,
-      "time": "2026-12-12T02:47:43.700441+00:00"
+    "IQMX": {
+      "name": "IQM Quantum Computers Oyj",
+      "price": 11.25,
+      "time": "2026-12-15T07:41:29.299929+00:00"
     },
-    "DH": {
-      "name": "Definitive Healthcare Corp.",
-      "price": 1.59,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "DHX": {
-      "name": "DHI Group, Inc.",
-      "price": 4.16,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "IAM": {
-      "name": "Iambic Therapeutics, Inc.",
-      "price": 17.98,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "KVHI": {
-      "name": "KVH Industries, Inc.",
-      "price": 7.65,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "PEPG": {
-      "name": "PepGen Inc.",
-      "price": 4.75,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "PYXS": {
-      "name": "Pyxis Oncology, Inc.",
-      "price": 1.93,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "QFIN": {
-      "name": "Qfin Holdings, Inc.",
-      "price": 6.04,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "RERE": {
-      "name": "ATRenew Inc.",
-      "price": 4.06,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "SFIX": {
-      "name": "Stitch Fix, Inc.",
-      "price": 3.45,
-      "time": "2026-12-12T02:47:43.700441+00:00"
-    },
-    "ULCC": {
-      "name": "Frontier Group Holdings, Inc.",
+    "KODK": {
+      "name": "Eastman Kodak Company",
       "price": 9.17,
-      "time": "2026-12-12T02:47:43.700441+00:00"
+      "time": "2026-12-15T07:41:29.299929+00:00"
     },
-    "VLRS": {
-      "name": "Controladora Vuela Compania de ",
-      "price": 8.58,
-      "time": "2026-12-12T02:47:43.700441+00:00"
+    "ONL": {
+      "name": "Orion Properties Inc.",
+      "price": 2.39,
+      "time": "2026-12-15T07:41:29.299929+00:00"
+    },
+    "SKYD": {
+      "name": "Skydance Corporation",
+      "price": 7.74,
+      "time": "2026-12-15T07:41:29.299929+00:00"
     }
   }
 }
