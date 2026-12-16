@@ -1,39 +1,24 @@
 {
   "alerted": {
-    "HSAI": {
-      "name": "Hesai Group",
-      "price": 14.76,
-      "time": "2026-12-16T03:13:28.397127+00:00"
+    "EXK": {
+      "name": "Endeavour Silver Corporation",
+      "price": 7.79,
+      "time": "2026-12-16T22:15:51.263709+00:00"
     },
-    "IMMR": {
-      "name": "Immersion Corporation",
-      "price": 7.72,
-      "time": "2026-12-16T03:13:28.397127+00:00"
+    "FLNC": {
+      "name": "Fluence Energy, Inc.",
+      "price": 6.26,
+      "time": "2026-12-16T22:15:51.263709+00:00"
     },
-    "IQMX": {
-      "name": "IQM Quantum Computers Oyj",
-      "price": 11.25,
-      "time": "2026-12-15T07:41:29.299929+00:00"
+    "FRVO": {
+      "name": "Fervo Energy Company",
+      "price": 16.55,
+      "time": "2026-12-16T22:15:51.263709+00:00"
     },
-    "KYNB": {
-      "name": "Kyntra Bio, Inc.",
-      "price": 2.64,
-      "time": "2026-12-16T03:13:28.397127+00:00"
-    },
-    "LX": {
-      "name": "LexinFintech Holdings Ltd.",
-      "price": 0.8962,
-      "time": "2026-12-16T03:13:28.397127+00:00"
-    },
-    "SMHI": {
-      "name": "SEACOR Marine Holdings Inc.",
-      "price": 9.25,
-      "time": "2026-12-16T03:13:28.397127+00:00"
-    },
-    "SPWH": {
-      "name": "Sportsman's Warehouse Holdings,",
-      "price": 2.68,
-      "time": "2026-12-16T03:13:28.397127+00:00"
+    "OFRM": {
+      "name": "Once Upon a Farm, PBC",
+      "price": 13.12,
+      "time": "2026-12-16T22:15:51.263709+00:00"
     }
   }
 }
