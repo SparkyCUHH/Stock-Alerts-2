@@ -1,5 +1,10 @@
 {
   "alerted": {
+    "CANG": {
+      "name": "Cango Inc.",
+      "price": 1.43,
+      "time": "2026-12-17T02:28:43.179368+00:00"
+    },
     "EXK": {
       "name": "Endeavour Silver Corporation",
       "price": 7.79,
