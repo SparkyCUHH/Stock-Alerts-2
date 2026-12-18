@@ -1,3 +1,19 @@
 {
-  "alerted": {}
+  "alerted": {
+    "BB": {
+      "name": "BlackBerry Limited",
+      "price": 12.7797,
+      "time": "2026-12-18T19:47:12.831254+00:00"
+    },
+    "IQMX": {
+      "name": "IQM Quantum Computers Oyj",
+      "price": 15.95,
+      "time": "2026-12-18T19:47:12.831254+00:00"
+    },
+    "LEGN": {
+      "name": "Legend Biotech Corporation",
+      "price": 19.64,
+      "time": "2026-12-18T19:47:12.831254+00:00"
+    }
+  }
 }
