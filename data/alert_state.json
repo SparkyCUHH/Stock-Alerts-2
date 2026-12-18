@@ -1,19 +1,104 @@
 {
   "alerted": {
+    "AGLT": {
+      "name": "Agility Robotics, Inc.",
+      "price": 13.49,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "ASC": {
+      "name": "Ardmore Shipping Corporation",
+      "price": 19.03,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
     "BB": {
       "name": "BlackBerry Limited",
       "price": 12.7797,
       "time": "2026-12-18T19:47:12.831254+00:00"
+    },
+    "EVC": {
+      "name": "Entravision Communications Corp",
+      "price": 10.3,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "FEAM": {
+      "name": "5E Advanced Materials, Inc.",
+      "price": 3.89,
+      "time": "2026-12-18T23:08:34.884897+00:00"
     },
     "IQMX": {
       "name": "IQM Quantum Computers Oyj",
       "price": 15.95,
       "time": "2026-12-18T19:47:12.831254+00:00"
     },
+    "LAES": {
+      "name": "SEALSQ Corp",
+      "price": 3.26,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
     "LEGN": {
       "name": "Legend Biotech Corporation",
       "price": 19.64,
       "time": "2026-12-18T19:47:12.831254+00:00"
+    },
+    "MX": {
+      "name": "Magnachip Semiconductor Corpora",
+      "price": 2.88,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "NCLH": {
+      "name": "Norwegian Cruise Line Holdings ",
+      "price": 19.51,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "NWCL": {
+      "name": "newcleo plc",
+      "price": 3.55,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "QVCG": {
+      "name": "QVC Group, Inc.",
+      "price": 9.51,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "REAL": {
+      "name": "The RealReal, Inc.",
+      "price": 13.88,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "RUN": {
+      "name": "Sunrun Inc.",
+      "price": 8.13,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "SPIR": {
+      "name": "Spire Global, Inc.",
+      "price": 8.31,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "SSMR": {
+      "name": "Sunshine Silver Mining & Refini",
+      "price": 13.43,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "SXC": {
+      "name": "SunCoke Energy, Inc.",
+      "price": 10.16,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "TMC": {
+      "name": "TMC the metals company Inc.",
+      "price": 2.18,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "UNIT": {
+      "name": "Uniti Group Inc.",
+      "price": 4.66,
+      "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "XE": {
+      "name": "X-Energy, Inc.",
+      "price": 9.51,
+      "time": "2026-12-18T23:08:34.884897+00:00"
     }
   }
 }
