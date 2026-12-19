@@ -35,11 +35,6 @@
       "price": 15.95,
       "time": "2026-12-18T19:47:12.831254+00:00"
     },
-    "LAES": {
-      "name": "SEALSQ Corp",
-      "price": 3.26,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
     "LEGN": {
       "name": "Legend Biotech Corporation",
       "price": 19.64,
@@ -65,21 +60,6 @@
       "price": 4.8,
       "time": "2026-12-19T07:34:35.191424+00:00"
     },
-    "QVCG": {
-      "name": "QVC Group, Inc.",
-      "price": 9.51,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "REAL": {
-      "name": "The RealReal, Inc.",
-      "price": 13.88,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "RUN": {
-      "name": "Sunrun Inc.",
-      "price": 8.13,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
     "SIND": {
       "name": "Sinda Ltd.",
       "price": 12.5,
@@ -98,21 +78,6 @@
     "SXC": {
       "name": "SunCoke Energy, Inc.",
       "price": 10.16,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "TMC": {
-      "name": "TMC the metals company Inc.",
-      "price": 2.18,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "UNIT": {
-      "name": "Uniti Group Inc.",
-      "price": 4.66,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "XE": {
-      "name": "X-Energy, Inc.",
-      "price": 9.51,
       "time": "2026-12-18T23:08:34.884897+00:00"
     }
   }
