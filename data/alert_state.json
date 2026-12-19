@@ -20,11 +20,6 @@
       "price": 10.3,
       "time": "2026-12-18T23:08:34.884897+00:00"
     },
-    "FEAM": {
-      "name": "5E Advanced Materials, Inc.",
-      "price": 3.89,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
     "IQMX": {
       "name": "IQM Quantum Computers Oyj",
       "price": 15.95,
@@ -39,11 +34,6 @@
       "name": "Legend Biotech Corporation",
       "price": 19.64,
       "time": "2026-12-18T19:47:12.831254+00:00"
-    },
-    "MX": {
-      "name": "Magnachip Semiconductor Corpora",
-      "price": 2.88,
-      "time": "2026-12-18T23:08:34.884897+00:00"
     },
     "NCLH": {
       "name": "Norwegian Cruise Line Holdings ",
