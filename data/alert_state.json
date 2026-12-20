@@ -25,6 +25,11 @@
       "price": 1.65,
       "time": "2026-12-19T07:34:35.191424+00:00"
     },
+    "FEAM": {
+      "name": "5E Advanced Materials, Inc.",
+      "price": 3.89,
+      "time": "2026-12-20T18:47:50.722225+00:00"
+    },
     "IQMX": {
       "name": "IQM Quantum Computers Oyj",
       "price": 15.95,
@@ -35,6 +40,11 @@
       "price": 19.64,
       "time": "2026-12-18T19:47:12.831254+00:00"
     },
+    "MX": {
+      "name": "Magnachip Semiconductor Corpora",
+      "price": 2.88,
+      "time": "2026-12-20T18:47:50.722225+00:00"
+    },
     "NCLH": {
       "name": "Norwegian Cruise Line Holdings ",
       "price": 19.51,
@@ -44,6 +54,16 @@
       "name": "newcleo plc",
       "price": 3.55,
       "time": "2026-12-18T23:08:34.884897+00:00"
+    },
+    "PRLD": {
+      "name": "Prelude Therapeutics Incorporat",
+      "price": 4.8,
+      "time": "2026-12-20T18:47:50.722225+00:00"
+    },
+    "SIND": {
+      "name": "Sinda Ltd.",
+      "price": 12.5,
+      "time": "2026-12-20T18:47:50.722225+00:00"
     },
     "SPIR": {
       "name": "Spire Global, Inc.",
