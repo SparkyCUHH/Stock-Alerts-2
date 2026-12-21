@@ -1,84 +1,19 @@
 {
   "alerted": {
-    "AGLT": {
-      "name": "Agility Robotics, Inc.",
-      "price": 13.49,
-      "time": "2026-12-18T23:08:34.884897+00:00"
+    "BOLD": {
+      "name": "Boundless Bio, Inc.",
+      "price": 0.4775,
+      "time": "2026-12-21T16:07:25.112080+00:00"
     },
-    "ASC": {
-      "name": "Ardmore Shipping Corporation",
-      "price": 19.03,
-      "time": "2026-12-18T23:08:34.884897+00:00"
+    "CARS": {
+      "name": "Cars.com Inc.",
+      "price": 17.02,
+      "time": "2026-12-21T16:07:25.112080+00:00"
     },
-    "BB": {
-      "name": "BlackBerry Limited",
-      "price": 12.7797,
-      "time": "2026-12-18T19:47:12.831254+00:00"
-    },
-    "EVC": {
-      "name": "Entravision Communications Corp",
-      "price": 10.3,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "EVO": {
-      "name": "Evotec SE",
-      "price": 1.65,
-      "time": "2026-12-19T07:34:35.191424+00:00"
-    },
-    "FEAM": {
-      "name": "5E Advanced Materials, Inc.",
-      "price": 3.89,
-      "time": "2026-12-21T06:38:01.532755+00:00"
-    },
-    "IQMX": {
-      "name": "IQM Quantum Computers Oyj",
-      "price": 15.95,
-      "time": "2026-12-18T19:47:12.831254+00:00"
-    },
-    "LEGN": {
-      "name": "Legend Biotech Corporation",
-      "price": 19.64,
-      "time": "2026-12-18T19:47:12.831254+00:00"
-    },
-    "MX": {
-      "name": "Magnachip Semiconductor Corpora",
-      "price": 2.88,
-      "time": "2026-12-21T06:38:01.532755+00:00"
-    },
-    "NCLH": {
-      "name": "Norwegian Cruise Line Holdings ",
-      "price": 19.51,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "NWCL": {
-      "name": "newcleo plc",
-      "price": 3.55,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "PRLD": {
-      "name": "Prelude Therapeutics Incorporat",
-      "price": 4.8,
-      "time": "2026-12-21T06:38:01.532755+00:00"
-    },
-    "SIND": {
-      "name": "Sinda Ltd.",
-      "price": 12.5,
-      "time": "2026-12-21T06:38:01.532755+00:00"
-    },
-    "SPIR": {
-      "name": "Spire Global, Inc.",
-      "price": 8.31,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "SSMR": {
-      "name": "Sunshine Silver Mining & Refini",
-      "price": 13.43,
-      "time": "2026-12-18T23:08:34.884897+00:00"
-    },
-    "SXC": {
-      "name": "SunCoke Energy, Inc.",
-      "price": 10.16,
-      "time": "2026-12-18T23:08:34.884897+00:00"
+    "PETS": {
+      "name": "PetMed Express, Inc.",
+      "price": 0.9903,
+      "time": "2026-12-21T16:07:25.112080+00:00"
     }
   }
 }
