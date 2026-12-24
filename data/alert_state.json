@@ -1,24 +1,19 @@
 {
   "alerted": {
-    "ALM": {
-      "name": "Almonty Industries Inc.",
-      "price": 9.21,
-      "time": "2026-12-23T21:30:20.094975+00:00"
-    },
     "BOLD": {
       "name": "Boundless Bio, Inc.",
       "price": 0.4311,
       "time": "2026-12-22T22:29:12.062456+00:00"
     },
-    "GPRO": {
-      "name": "GoPro, Inc.",
-      "price": 0.73,
-      "time": "2026-12-23T21:30:20.094975+00:00"
+    "RGP": {
+      "name": "Resources Connection, Inc.",
+      "price": 2.71,
+      "time": "2026-12-24T15:13:32.569994+00:00"
     },
-    "LGO": {
-      "name": "Largo Inc.",
-      "price": 0.2731,
-      "time": "2026-12-23T21:30:20.094975+00:00"
+    "XIFR": {
+      "name": "XPLR Infrastructure, LP",
+      "price": 10.78,
+      "time": "2026-12-24T15:13:32.569994+00:00"
     }
   }
 }
