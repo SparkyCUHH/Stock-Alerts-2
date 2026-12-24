@@ -5,10 +5,20 @@
       "price": 0.4311,
       "time": "2026-12-22T22:29:12.062456+00:00"
     },
+    "HUMA": {
+      "name": "Humacyte, Inc.",
+      "price": 0.545,
+      "time": "2026-12-24T20:40:26.721719+00:00"
+    },
     "RGP": {
       "name": "Resources Connection, Inc.",
       "price": 2.71,
       "time": "2026-12-24T15:13:32.569994+00:00"
+    },
+    "TEAD": {
+      "name": "Teads Holding Co.",
+      "price": 0.1831,
+      "time": "2026-12-24T20:40:26.721719+00:00"
     },
     "XIFR": {
       "name": "XPLR Infrastructure, LP",
