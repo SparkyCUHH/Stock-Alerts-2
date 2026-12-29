@@ -5,40 +5,20 @@
       "price": 0.4311,
       "time": "2026-12-22T22:29:12.062456+00:00"
     },
-    "CNDT": {
-      "name": "Conduent Incorporated",
-      "price": 0.9846,
-      "time": "2026-12-28T19:34:21.692175+00:00"
+    "GCTS": {
+      "name": "GCT Semiconductor Holding, Inc.",
+      "price": 1.32,
+      "time": "2026-12-29T17:39:44.144593+00:00"
     },
-    "GPRO": {
-      "name": "GoPro, Inc.",
-      "price": 0.9823,
-      "time": "2026-12-28T19:34:21.692175+00:00"
+    "GEMI": {
+      "name": "Gemini Space Station, Inc.",
+      "price": 1.5594,
+      "time": "2026-12-29T17:39:44.144593+00:00"
     },
-    "NFE": {
-      "name": "New Fortress Energy Inc.",
-      "price": 5.735,
-      "time": "2026-12-28T19:34:21.692175+00:00"
-    },
-    "NLST": {
-      "name": "Netlist, Inc.",
-      "price": 6.008,
-      "time": "2026-12-28T19:34:21.692175+00:00"
-    },
-    "RFL": {
-      "name": "Rafael Holdings, Inc.",
-      "price": 1.16,
-      "time": "2026-12-28T19:34:21.692175+00:00"
-    },
-    "USAR": {
-      "name": "USA Rare Earth, Inc.",
-      "price": 7.035,
-      "time": "2026-12-28T19:34:21.692175+00:00"
-    },
-    "XRX": {
-      "name": "Xerox Holdings Corporation",
-      "price": 1.8323,
-      "time": "2026-12-28T19:34:21.692175+00:00"
+    "YRD": {
+      "name": "Yiren Digital Ltd.",
+      "price": 0.474273,
+      "time": "2026-12-29T17:39:44.144593+00:00"
     }
   }
 }
