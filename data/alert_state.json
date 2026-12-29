@@ -1,10 +1,5 @@
 {
   "alerted": {
-    "BOLD": {
-      "name": "Boundless Bio, Inc.",
-      "price": 0.4311,
-      "time": "2026-12-22T22:29:12.062456+00:00"
-    },
     "GCTS": {
       "name": "GCT Semiconductor Holding, Inc.",
       "price": 1.32,
@@ -14,6 +9,16 @@
       "name": "Gemini Space Station, Inc.",
       "price": 1.5594,
       "time": "2026-12-29T17:39:44.144593+00:00"
+    },
+    "NFE": {
+      "name": "New Fortress Energy Inc.",
+      "price": 6.75,
+      "time": "2026-12-29T22:50:26.525046+00:00"
+    },
+    "USAR": {
+      "name": "USA Rare Earth, Inc.",
+      "price": 7.24,
+      "time": "2026-12-29T22:50:26.525046+00:00"
     },
     "YRD": {
       "name": "Yiren Digital Ltd.",
