@@ -1,5 +1,10 @@
 {
   "alerted": {
+    "NPWR": {
+      "name": "NET Power Inc.",
+      "price": 0.83,
+      "time": "2026-12-31T23:59:46.482799+00:00"
+    },
     "TGB": {
       "name": "Trekor Metals Limited",
       "price": 7.1599,
